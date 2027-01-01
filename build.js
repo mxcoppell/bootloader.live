@@ -94,9 +94,9 @@ function generatePostPage(post, renderedHtml, imageUrl) {
         description: post.excerpt,
         datePublished: post.date,
         url: postUrl,
-        author: { '@type': 'Person', name: 'Michael Xie' },
+        author: { '@type': 'Person', name: 'Min Xie' },
         keywords: keywords,
-        publisher: { '@type': 'Person', name: 'Michael Xie' }
+        publisher: { '@type': 'Person', name: 'Min Xie' }
     };
     if (imageUrl) jsonLdObj.image = imageUrl;
     const jsonLd = JSON.stringify(jsonLdObj, null, 4);
